@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AB POWER | حلول رقمية متكاملة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <p>جاري التحميل...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-bolt"></i>
+                <span class="brand-text">AB POWER</span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active" data-i18n="home">الرئيسية</a>
+                <a href="#about" class="nav-link" data-i18n="about">من نحن</a>
+                <a href="#services" class="nav-link" data-i18n="services">الخدمات</a>
+                <a href="#portfolio" class="nav-link" data-i18n="portfolio">أعمالنا</a>
+                <a href="#pricing" class="nav-link" data-i18n="pricing">الأسعار</a>
+                <a href="#contact" class="nav-link" data-i18n="contact">تواصل معنا</a>
+            </div>
+            <div class="nav-actions">
+                <button class="lang-btn" id="langBtn">
+                    <i class="fas fa-globe"></i>
+                    <span>EN</span>
+                </button>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge" data-aos="fade-up">
+                    <i class="fas fa-rocket"></i>
+                    <span data-i18n="hero_badge">حلول رقمية متكاملة</span>
+                </div>
+                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                    <span class="gradient-text" data-i18n="hero_title_1">أنظمة ERP</span>
+                    <span data-i18n="hero_title_2">ومواقع إلكترونية</span>
+                    <span class="gradient-text" data-i18n="hero_title_3">احترافية</span>
+                </h1>
+                <p class="hero-desc" data-aos="fade-up" data-aos-delay="200" data-i18n="hero_desc">
+                    نصنع لك أنظمة إدارة متكاملة ومواقع إلكترونية متطورة بأحدث التقنيات. من عيادات الأسنان إلى المتاجر الإلكترونية، نحول أفكارك إلى واقع رقمي.
+                </p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="300">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        <span data-i18n="btn_start">ابدأ مشروعك</span>
+                    </a>
+                    <a href="#portfolio" class="btn btn-outline">
+                        <i class="fas fa-eye"></i>
+                        <span data-i18n="btn_works">شاهد أعمالنا</span>
+                    </a>
+                </div>
+                <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-item">
+                        <span class="stat-number">+50</span>
+                        <span class="stat-label" data-i18n="stat_projects">مشروع منجز</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">+30</span>
+                        <span class="stat-label" data-i18n="stat_clients">عميل سعيد</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label" data-i18n="stat_support">دعم فني</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual" data-aos="fade-left" data-aos-delay="200">
+                <div class="dashboard-mockup">
+                    <div class="mockup-header">
+                        <div class="mockup-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="mockup-title">ERP Dashboard</div>
+                    </div>
+                    <div class="mockup-body">
+                        <div class="mockup-sidebar">
+                            <div class="mockup-menu-item active"><i class="fas fa-home"></i></div>
+                            <div class="mockup-menu-item"><i class="fas fa-users"></i></div>
+                            <div class="mockup-menu-item"><i class="fas fa-chart-bar"></i></div>
+                            <div class="mockup-menu-item"><i class="fas fa-cog"></i></div>
+                        </div>
+                        <div class="mockup-content">
+                            <div class="mockup-cards">
+                                <div class="mockup-card">
+                                    <div class="card-icon blue"><i class="fas fa-tooth"></i></div>
+                                    <div class="card-info">
+                                        <span class="card-label">Patients</span>
+                                        <span class="card-value">1,248</span>
+                                    </div>
+                                </div>
+                                <div class="mockup-card">
+                                    <div class="card-icon green"><i class="fas fa-money-bill-wave"></i></div>
+                                    <div class="card-info">
+                                        <span class="card-label">Revenue</span>
+                                        <span class="card-value">$45.2K</span>
+                                    </div>
+                                </div>
+                                <div class="mockup-card">
+                                    <div class="card-icon purple"><i class="fas fa-calendar-check"></i></div>
+                                    <div class="card-info">
+                                        <span class="card-label">Appointments</span>
+                                        <span class="card-value">89</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mockup-chart">
+                                <div class="chart-bar" style="height: 40%"></div>
+                                <div class="chart-bar" style="height: 70%"></div>
+                                <div class="chart-bar" style="height: 55%"></div>
+                                <div class="chart-bar" style="height: 85%"></div>
+                                <div class="chart-bar" style="height: 60%"></div>
+                                <div class="chart-bar" style="height: 90%"></div>
+                                <div class="chart-bar" style="height: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="about-card">
+                        <div class="about-avatar">
+                            <img src="assets/akram.jpg" alt="AKRAM BOUZITOUNA - Founder & CEO of AB POWER">
+                        </div>
+                        <div class="about-info-card">
+                            <h3>AKRAM BOUZITOUNA</h3>
+                            <span class="about-role">Founder & CEO</span>
+                            <div class="about-languages">
+                                <span class="lang-badge"><i class="fas fa-globe"></i> AR</span>
+                                <span class="lang-badge"><i class="fas fa-globe"></i> FR</span>
+                                <span class="lang-badge"><i class="fas fa-globe"></i> EN</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-stats-row">
+                        <div class="about-stat-box">
+                            <span class="asb-number">2020</span>
+                            <span class="asb-label">سنة التأسيس</span>
+                        </div>
+                        <div class="about-stat-box">
+                            <span class="asb-number">+50</span>
+                            <span class="asb-label">مشروع منجز</span>
+                        </div>
+                        <div class="about-stat-box">
+                            <span class="asb-number">100%</span>
+                            <span class="asb-label">رضا العملاء</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <span class="section-tag" data-i18n="about_tag">من نحن</span>
+                    <h2 class="section-title" data-i18n="about_title">نحول <span class="gradient-text">أفكارك</span> إلى واقع رقمي</h2>
+                    <div class="about-text">
+                        <p class="about-lead">
+                            <strong>أكرم بوزيتونة</strong>، مؤسس شركة <strong>AB POWER</strong>، متخرج من جامعة الأخوة منتوري بشهادة ماجستير بتقدير جيد، بالإضافة إلى شهادة ليسانس في مجال تطوير المواقع الإلكترونية والتطبيقات. حالياً طالب في مجال الذكاء الاصطناعي.
+                        </p>
+                        <p>
+                            أسست شركة <strong>AB POWER</strong> عام 2020 بمساعدة بعض الأصدقاء، بهدف تقديم حلول رقمية متكاملة تشمل أنظمة ERP، المواقع الإلكترونية، والتطبيقات. نتحدث ثلاث لغات: العربية، الفرنسية، والإنجليزية، مما يمكّننا من خدمة عملاء متنوعين حول العالم.
+                        </p>
+                        <p>
+                            نسكن في الجزائر، مدينة قسنطينة، بلدية ابن باديس. نؤمن بأن <strong>النجاح يبدأ بفريق</strong>، ولذلك نعمل بروح الفريق الواحد لنقدم لك أفضل تجربة قبل الشراء وبعده، مع متابعة تقنية مستمرة تضمن استمرارية مشروعك.
+                        </p>
+                    </div>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>ماجستير + ليسانس</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-brain"></i>
+                            <span>متخصص في الذكاء الاصطناعي</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-headset"></i>
+                            <span>دعم فني مستمر</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>قسنطينة، الجزائر</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag" data-i18n="services_tag">خدماتنا</span>
+                <h2 class="section-title" data-i18n="services_title">حلول رقمية <span class="gradient-text">شاملة</span></h2>
+                <p class="section-desc" data-i18n="services_desc">نقدم مجموعة متكاملة من الخدمات الرقمية المصممة خصيصًا لتنمية أعمالك</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 data-i18n="service_erp_title">أنظمة ERP متكاملة</h3>
+                    <p data-i18n="service_erp_desc">أنظمة إدارة موارد المؤسسات مخصصة لمجالك. عيادات، متاجر، مدارس، مصانع، وغيرها. بناءً على Odoo أو من الصفر.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> <span data-i18n="feature_erp_1">إدارة المرضى والمواعيد</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="feature_erp_2">المخزون والمشتريات</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="feature_erp_3">التقارير المالية</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="feature_erp_4">لوحة تحكم تفاعلية</span></li>
+                    </ul>
+                    <a href="#contact" class="service-link">
+                        <span data-i18n="btn_order">اطلب الآن</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                <div class="service-card featured" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-badge" data-i18n="popular">الأكثر طلباً</div>
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 data-i18n="service_web_title">تطوير المواقع الإلكترونية</h3>
+                    <p data-i18n="service_web_desc">مواقع إلكترونية حديثة، سريعة، ومتجاوبة. من الصفحات التعريفية إلى المتاجر الإلكترونية المتكاملة.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> <span data-i18n="feature_web_1">تصميم عصري ومتجاوب</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="feature_web_2">تحسين محركات البحث SEO</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="feature_web_3">دفع إلكتروني متكامل</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="feature_web_4">لوحة تحكم سهلة</span></li>
+                    </ul>
+                    <a href="#contact" class="service-link">
+                        <span data-i18n="btn_order">اطلب الآن</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 data-i18n="service_mobile_title">تطبيقات الجوال</h3>
+                    <p data-i18n="service_mobile_desc">تطبيقات Android و iOS مخصصة لعملك. واجهات سلسة وأداء عالي.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> <span data-i18n="feature_mobile_1">تصميم native</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="feature_mobile_2">إشعارات فورية</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="feature_mobile_3">مزامنة مع الـ ERP</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="feature_mobile_4">دعم كامل</span></li>
+                    </ul>
+                    <a href="#contact" class="service-link">
+                        <span data-i18n="btn_order">اطلب الآن</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag" data-i18n="portfolio_tag">أعمالنا</span>
+                <h2 class="section-title" data-i18n="portfolio_title">نماذج من <span class="gradient-text">مشاريعنا</span></h2>
+                <p class="section-desc" data-i18n="portfolio_desc">استعرض بعض المشاريع التي قمنا بتنفيذها لعملائنا</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-card featured-project" data-aos="fade-up" data-aos-delay="0">
+                    <div class="portfolio-gallery">
+                        <div class="gallery-main">
+                            <img src="assets/dental-list.jpg" alt="Dental Clinic - Patients List" class="gallery-img active" data-index="0">
+                            <img src="assets/dental-form-1.jpg" alt="Dental Clinic - Patient Form" class="gallery-img" data-index="1">
+                            <img src="assets/dental-form-2.jpg" alt="Dental Clinic - Payment Section" class="gallery-img" data-index="2">
+                            <img src="assets/dental-purchases-list.jpg" alt="Dental Clinic - Purchases" class="gallery-img" data-index="3">
+                            <img src="assets/dental-purchases-form.jpg" alt="Dental Clinic - Purchase Form" class="gallery-img" data-index="4">
+                            <img src="assets/dental-profit.jpg" alt="Dental Clinic - Profit Report" class="gallery-img" data-index="5">
+                            <div class="gallery-nav gallery-prev"><i class="fas fa-chevron-right"></i></div>
+                            <div class="gallery-nav gallery-next"><i class="fas fa-chevron-left"></i></div>
+                            <div class="gallery-counter"><span class="current">1</span> / <span class="total">6</span></div>
+                        </div>
+                        <div class="gallery-thumbs">
+                            <img src="assets/dental-list.jpg" class="thumb active" data-index="0" alt="thumb">
+                            <img src="assets/dental-form-1.jpg" class="thumb" data-index="1" alt="thumb">
+                            <img src="assets/dental-form-2.jpg" class="thumb" data-index="2" alt="thumb">
+                            <img src="assets/dental-purchases-list.jpg" class="thumb" data-index="3" alt="thumb">
+                            <img src="assets/dental-purchases-form.jpg" class="thumb" data-index="4" alt="thumb">
+                            <img src="assets/dental-profit.jpg" class="thumb" data-index="5" alt="thumb">
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">ERP System</span>
+                        <h3 data-i18n="project_dental_title">نظام عيادة الأسنان</h3>
+                        <p data-i18n="project_dental_desc">نظام إدارة متكامل لعيادات الأسنان يشمل إدارة المرضى، المواعيد، المشتريات، والتقارير المالية مع لوحة تحكم تفاعلية.</p>
+                        <div class="portfolio-tags">
+                            <span>Odoo 17</span>
+                            <span>Python</span>
+                            <span>PostgreSQL</span>
+                            <span>XML</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-actions">
+                                <a href="#" class="portfolio-btn"><i class="fas fa-link"></i></a>
+                                <a href="#" class="portfolio-btn"><i class="fas fa-expand"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-visual ecommerce">
+                            <div class="mini-dashboard">
+                                <div class="mini-header">
+                                    <span class="mini-dot red"></span>
+                                    <span class="mini-dot yellow"></span>
+                                    <span class="mini-dot green"></span>
+                                    <span class="mini-title">E-Commerce</span>
+                                </div>
+                                <div class="mini-body" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);">
+                                    <div class="mini-products">
+                                        <div class="mini-product">
+                                            <div class="mp-img"></div>
+                                            <div class="mp-info">
+                                                <span class="mp-name">Product 1</span>
+                                                <span class="mp-price">$99</span>
+                                            </div>
+                                        </div>
+                                        <div class="mini-product">
+                                            <div class="mp-img"></div>
+                                            <div class="mp-info">
+                                                <span class="mp-name">Product 2</span>
+                                                <span class="mp-price">$149</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="mini-cart">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span class="cart-badge">3</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Web Development</span>
+                        <h3 data-i18n="project_ecommerce_title">متجر إلكتروني متكامل</h3>
+                        <p data-i18n="project_ecommerce_desc">متجر إلكتروني حديث مع سلة مشتريات، بوابة دفع، إدارة مخزون، ولوحة تحكم للتاجر.</p>
+                        <div class="portfolio-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Stripe</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-actions">
+                                <a href="#" class="portfolio-btn"><i class="fas fa-link"></i></a>
+                                <a href="#" class="portfolio-btn"><i class="fas fa-expand"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-visual landing">
+                            <div class="mini-dashboard" style="background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);">
+                                <div class="mini-hero">
+                                    <h4>Digital Agency</h4>
+                                    <p>We build future</p>
+                                    <div class="mini-btn"></div>
+                                </div>
+                                <div class="mini-features">
+                                    <div class="mf-item"></div>
+                                    <div class="mf-item"></div>
+                                    <div class="mf-item"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Web Design</span>
+                        <h3 data-i18n="project_landing_title">موقع تعريفي احترافي</h3>
+                        <p data-i18n="project_landing_desc">موقع تعريفي بتصميم عصري وأنيميشنات سلسة، محسن لمحركات البحث ومتجاوب مع جميع الأجهزة.</p>
+                        <div class="portfolio-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>GSAP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag" data-i18n="pricing_tag">الأسعار</span>
+                <h2 class="section-title" data-i18n="pricing_title">باقات <span class="gradient-text">مناسبة للجميع</span></h2>
+                <p class="section-desc" data-i18n="pricing_desc">اختر الباقة التي تناسب احتياجاتك وابدأ مشروعك اليوم</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="pricing-header">
+                        <h3 data-i18n="plan_basic">الباقة الأساسية</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">499</span>
+                            <span class="period" data-i18n="period">/مشروع</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> <span data-i18n="plan_basic_1">موقع تعريفي 5 صفحات</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="plan_basic_2">تصميم متجاوب</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="plan_basic_3">SEO أساسي</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="plan_basic_4">دعم فني 3 أشهر</span></li>
+                        <li class="disabled"><i class="fas fa-times"></i> <span data-i18n="plan_basic_5">لوحة تحكم</span></li>
+                        <li class="disabled"><i class="fas fa-times"></i> <span data-i18n="plan_basic_6">نظام ERP</span></li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-block">
+                        <span data-i18n="btn_select">اختر الباقة</span>
+                    </a>
+                </div>
+                <div class="pricing-card popular" data-aos="fade-up" data-aos-delay="100">
+                    <div class="popular-badge" data-i18n="most_popular">الأكثر شعبية</div>
+                    <div class="pricing-header">
+                        <h3 data-i18n="plan_pro">الباقة الاحترافية</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">1,299</span>
+                            <span class="period" data-i18n="period">/مشروع</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> <span data-i18n="plan_pro_1">موقع/متجر متكامل</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="plan_pro_2">لوحة تحكم مخصصة</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="plan_pro_3">بوابة دفع إلكتروني</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="plan_pro_4">SEO متقدم</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="plan_pro_5">دعم فني 6 أشهر</span></li>
+                        <li class="disabled"><i class="fas fa-times"></i> <span data-i18n="plan_pro_6">نظام ERP متكامل</span></li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-block">
+                        <span data-i18n="btn_select">اختر الباقة</span>
+                    </a>
+                </div>
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="pricing-header">
+                        <h3 data-i18n="plan_enterprise">باقة المؤسسات</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">2,999</span>
+                            <span class="period" data-i18n="period">/مشروع</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> <span data-i18n="plan_ent_1">نظام ERP متكامل</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="plan_ent_2">موقع إلكتروني مرتبط</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="plan_ent_3">تطبيق جوال</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="plan_ent_4">استضافة سحابية سنة</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="plan_ent_5">دعم فني 12 شهر</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="plan_ent_6">تدريب وتسليم كامل</span></li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-block">
+                        <span data-i18n="btn_select">اختر الباقة</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info" data-aos="fade-right">
+                    <span class="section-tag" data-i18n="contact_tag">تواصل معنا</span>
+                    <h2 data-i18n="contact_title">لنبدأ <span class="gradient-text">مشروعك</span> اليوم</h2>
+                    <p data-i18n="contact_desc">أخبرنا بفكرتك وسنقوم بتحويلها إلى واقع رقمي بأحدث التقنيات وأفضل الأسعار.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <span class="contact-label" data-i18n="email">البريد الإلكتروني</span>
+                                <span class="contact-value">akrambouzitouna2023@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <span class="contact-label" data-i18n="phone">الهاتف</span>
+                                <span class="contact-value">0776727706</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <span class="contact-label" data-i18n="address">العنوان</span>
+                                <span class="contact-value">قسنطينة، الجزائر</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <span class="contact-label" data-i18n="availability">التوفر</span>
+                                <span class="contact-value" data-i18n="availability_val">طوال أيام الأسبوع</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-i18n="form_name">الاسم الكامل</label>
+                                <input type="text" placeholder="أحمد محمد" required>
+                            </div>
+                            <div class="form-group">
+                                <label data-i18n="form_email">البريد الإلكتروني</label>
+                                <input type="email" placeholder="ahmed@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="form_service">نوع الخدمة</label>
+                            <select required>
+                                <option value="" data-i18n="form_select">اختر الخدمة...</option>
+                                <option value="erp" data-i18n="form_erp">نظام ERP مخصص</option>
+                                <option value="web" data-i18n="form_web">موقع إلكتروني</option>
+                                <option value="mobile" data-i18n="form_mobile">تطبيق جوال</option>
+                                <option value="full" data-i18n="form_full">حل متكامل</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="form_budget">الميزانية المتوقعة</label>
+                            <select>
+                                <option value="" data-i18n="form_select_budget">اختر الميزانية...</option>
+                                <option value="500">$500 - $1,000</option>
+                                <option value="1000">$1,000 - $2,500</option>
+                                <option value="2500">$2,500 - $5,000</option>
+                                <option value="5000">$5,000+</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="form_message">تفاصيل المشروع</label>
+                            <textarea rows="5" placeholder="صف فكرتك بالتفصيل..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i>
+                            <span data-i18n="form_submit">إرسال الطلب</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-brand">
+                        <i class="fas fa-bolt"></i>
+                        <span>AB POWER</span>
+                    </div>
+                    <p data-i18n="footer_desc">نحول أفكارك إلى واقع رقمي بأحدث التقنيات وأفضل المعايير. حلول ERP متكاملة ومواقع إلكترونية احترافية ومتابعة تقنية مستمرة.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_services">الخدمات</h4>
+                    <a href="#services" data-i18n="service_erp_title">أنظمة ERP</a>
+                    <a href="#services" data-i18n="service_web_title">تطوير المواقع</a>
+                    <a href="#services" data-i18n="service_mobile_title">تطبيقات الجوال</a>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_company">الشركة</h4>
+                    <a href="#about" data-i18n="about">من نحن</a>
+                    <a href="#portfolio" data-i18n="portfolio">أعمالنا</a>
+                    <a href="#pricing" data-i18n="pricing">الأسعار</a>
+                    <a href="#contact" data-i18n="contact">تواصل معنا</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="copyright">© 2026 AB POWER. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">تم الإرسال بنجاح!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
